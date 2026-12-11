@@ -81,7 +81,6 @@
   <div id="vig"></div>
   <div id="tags"></div>
   <div id="bubble"><div id="av"></div><div><div id="ulb">SELAMAT DATANG</div><div id="un"></div><div id="msg"></div></div></div>
-  <div id="title">PASAR DARK SYSTEM . KOMEN BIAR KARAKTERMU MUNCUL DI PASAR INI</div>
   <div id="status"></div>
 </div>
 
@@ -571,7 +570,6 @@ function resize() {
   camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
   const land = innerWidth >= innerHeight;
   document.documentElement.style.setProperty('--u', (land ? innerHeight / 520 : Math.min(innerWidth, innerHeight * 0.5625) / 400).toFixed(3));
-  document.getElementById('title').style.bottom = land ? 'calc(24px*var(--u))' : 'calc(150px*var(--u))';
 }
 addEventListener('resize', resize); resize();
 
